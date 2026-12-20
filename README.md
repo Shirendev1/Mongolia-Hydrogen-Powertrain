@@ -26,6 +26,14 @@ Integrating Green Hydrogen with Bosch Powertrain technologies for Mongolia’s c
 - Safety by Design  
 - Local Capacity Building
 
+## Engine Development
+
+Goals for the engine itself:
+
+- Retrofit existing combustion engines to use hydrogen as fuel
+- Optimize hydrogen combustion for maximum energy efficiency
+- Develop simulation models to predict engine performance
+
 ## Pilot Areas
 
 - Mining haul trucks conversion  
@@ -36,3 +44,7 @@ Integrating Green Hydrogen with Bosch Powertrain technologies for Mongolia’s c
 ## Contribution
 
 Open for engineers, policy experts, students and communities.
+
+## Status
+
+Concept stage. This repository also includes the earlier [Hydrogen-Engine](https://github.com/Shirendev1/Hydrogen-Engine) idea.
